@@ -18,14 +18,14 @@
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
+  <header class="topbar">
     <div class="accent-bar" aria-hidden="true"></div>
-    <div class="wrap nav">
+    <div class="wrap topbar-inner">
       <a class="brand" href="../index.html">
         <img src="../assets/ng_logo.png" alt="" width="256" height="256">
         <span>Nicholas A Gayle</span>
@@ -40,13 +40,14 @@
         <a href="gm-deck.html">GM Deck</a>
         <a href="onboarding-training-dashboard.html">Onboarding Dashboard</a>
         <a href="../index.html#contact">Contact</a>
+        <a class="nav-cta" href="../assets/Nicholas_Gayle_Resume.pdf">Download Résumé</a>
       </nav>
     </div>
   </header>
   <noscript>
     <style>
-      @media (max-width: 1080px) {
-        .nav-links { display: flex !important; position: static; box-shadow: none; border: 0; }
+      @media (max-width: 1180px) {
+        .nav-links { display: flex !important; position: static; box-shadow: none; border: 0; flex-direction: row; flex-wrap: wrap; }
         .nav-toggle { display: none !important; }
       }
     </style>
@@ -99,14 +100,14 @@
         </section>
 
         <section class="step" id="ask">
-          <p class="step-kicker">Step 01</p>
+          <p class="step-kicker">01</p>
           <h2>Ask</h2>
           <p>I started with the question and the constraints, not the chart. I worked from a Statement of Work for Baseball Operations: add wins to an 87–75 team with one right-handed bat under a proposed $245.3M 2027 cap. Pitching and catcher free agency stayed out of scope.</p>
           <p>The 2026 Red Sox finished 87–75, third in the AL East. They scored 4.25 runs per game (23rd), hit 163 home runs (26th), and posted a 99 wRC+.</p>
         </section>
 
         <section class="step" id="prepare">
-          <p class="step-kicker">Step 02</p>
+          <p class="step-kicker">02</p>
           <h2>Prepare</h2>
           <p>The payroll frame is the proposed 2027 CBT cap of $245.3M and a floor of $171.2M. $258.2M is a 2028 sensitivity figure only. It is not the 2027 cap.</p>
           <p>The payroll baseline is the $249.8M MLBTR CBT baseline. About $18.9M in projected non-tender savings leaves about $14.4M of room under $245.3M. That room is enough for one bat, not two.</p>
@@ -114,7 +115,7 @@
         </section>
 
         <section class="step" id="process">
-          <p class="step-kicker">Step 03</p>
+          <p class="step-kicker">03</p>
           <h2>Process</h2>
           <p>I cleaned the data so the join was honest.</p>
           <ol class="flow">
@@ -131,14 +132,14 @@
         </section>
 
         <section class="step" id="analyze">
-          <p class="step-kicker">Step 04</p>
+          <p class="step-kicker">04</p>
           <h2>Analyze</h2>
           <p>About $14.4M of room is enough for one signing. The Excel charts show that only one signing fits under the proposed $245.3M 2027 cap. The board is a pursuit order for that one signing, not a package of two bats.</p>
           <p>Shortstop and second base are the open needs. Dubón is the utility and middle-infield hedge. Bohm is the right-handed bat at first base or designated hitter. Ward is the right-handed bat hedge, using the corrected two-team line.</p>
         </section>
 
         <section class="step" id="share">
-          <p class="step-kicker">Step 05</p>
+          <p class="step-kicker">05</p>
           <h2>Share</h2>
           <p>The answer is built for a decision-maker: a 20-slide PowerPoint for the front office, Excel charts that show only one signing fits, a Statement of Work, a GM memo, and a pursuit board on Tableau Public. Tableau is a tool I am currently learning. The public workbook is the capstone visual.</p>
           <figure class="figure">
@@ -158,7 +159,7 @@
         </section>
 
         <section class="step" id="act">
-          <p class="step-kicker">Step 06</p>
+          <p class="step-kicker">06</p>
           <h2>Act</h2>
           <p>Sign one player, in this order.</p>
           <div class="table-scroll" tabindex="0">

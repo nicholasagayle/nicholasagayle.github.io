@@ -18,14 +18,14 @@
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
+  <header class="topbar">
     <div class="accent-bar" aria-hidden="true"></div>
-    <div class="wrap nav">
+    <div class="wrap topbar-inner">
       <a class="brand" href="../index.html">
         <img src="../assets/ng_logo.png" alt="" width="256" height="256">
         <span>Nicholas A Gayle</span>
@@ -40,13 +40,14 @@
         <a href="gm-deck.html" aria-current="page">GM Deck</a>
         <a href="onboarding-training-dashboard.html">Onboarding Dashboard</a>
         <a href="../index.html#contact">Contact</a>
+        <a class="nav-cta" href="../assets/Nicholas_Gayle_Resume.pdf">Download Résumé</a>
       </nav>
     </div>
   </header>
   <noscript>
     <style>
-      @media (max-width: 1080px) {
-        .nav-links { display: flex !important; position: static; box-shadow: none; border: 0; }
+      @media (max-width: 1180px) {
+        .nav-links { display: flex !important; position: static; box-shadow: none; border: 0; flex-direction: row; flex-wrap: wrap; }
         .nav-toggle { display: none !important; }
       }
     </style>
@@ -96,28 +97,28 @@
         </section>
 
         <section class="step" id="ask">
-          <p class="step-kicker">Ask</p>
+          <p class="step-kicker">01</p>
           <h2>The brief opens on the constraint.</h2>
           <p>The Statement of Work for Baseball Operations asks for wins added to an 87–75 team with one right-handed bat under a proposed $245.3M 2027 cap. Pitching and catcher free agency stay out of scope from the first slides.</p>
           <p>The 2026 club finished 87–75, third in the AL East, with 4.25 runs per game (23rd), 163 home runs (26th), and a 99 wRC+.</p>
         </section>
 
         <section class="step" id="prepare">
-          <p class="step-kicker">Prepare</p>
+          <p class="step-kicker">02</p>
           <h2>The cap, the floor, and what is not the cap.</h2>
           <p>The deck separates three payroll numbers so they are not mixed later. The proposed 2027 CBT cap is $245.3M. The floor is $171.2M. $258.2M is a 2028 sensitivity figure only.</p>
           <p>The baseline is the $249.8M MLBTR CBT baseline. About $18.9M in projected non-tender savings leaves about $14.4M of room under $245.3M. The room is the point of the briefing: one bat, not two.</p>
         </section>
 
         <section class="step" id="process">
-          <p class="step-kicker">Process</p>
+          <p class="step-kicker">03</p>
           <h2>How the pool got to 18 names.</h2>
           <p>The cleaning is on the slides so a reader can see what was removed. Forty-four raw free-agent rows become 39 after a <code>Player_Key</code> dedupe. Twenty-five right-handed hitters stay. Seven catchers drop because Adley Rutschman is the 2027 catcher. The pool is 18 players. Empty WAR columns are dropped, not invented.</p>
           <p>Taylor Ward’s 2026 line on the board is the corrected two-team line, Orioles and Mariners: 7 home runs, .225/.359/.311, 1.7 bWAR.</p>
         </section>
 
         <section class="step" id="analyze">
-          <p class="step-kicker">Analyze</p>
+          <p class="step-kicker">04</p>
           <h2>Where the 2026 lineup needs help.</h2>
           <p>Left field is treated as covered, following the Boston Globe on November 6, 2026. The open weaknesses are shortstop (sOPS+ 89) and second base (93). That is why a utility and middle-infield hedge sits above a corner bat.</p>
           <figure class="figure">
@@ -130,14 +131,14 @@
         </section>
 
         <section class="step" id="share">
-          <p class="step-kicker">Share</p>
+          <p class="step-kicker">05</p>
           <h2>What the room is handed.</h2>
           <p>The briefing is the 20-slide PowerPoint. Beside it: Excel charts that show only one signing fits under the proposed $245.3M 2027 cap, and the same pursuit board on Tableau Public. I am currently learning Tableau. The workbook is a capstone deliverable, shown here so the board can be checked outside the slides.</p>
           <p><a href="https://public.tableau.com/app/profile/nicholas.gayle/viz/BostonRedSox2027FreeAgentStrategy/PursuitBoard_1" target="_blank" rel="noopener noreferrer">View on Tableau Public</a></p>
         </section>
 
         <section class="step" id="act">
-          <p class="step-kicker">Act</p>
+          <p class="step-kicker">06</p>
           <h2>The recommendation table.</h2>
           <p>Sign one player. The order is the recommendation.</p>
           <div class="table-scroll" tabindex="0">

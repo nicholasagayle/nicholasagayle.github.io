@@ -18,15 +18,15 @@
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body class="has-banner">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
+  <header class="topbar">
     <div class="accent-bar" aria-hidden="true"></div>
     <p class="sample-banner" role="note">Recreated sample · simulated data · no real employee data</p>
-    <div class="wrap nav">
+    <div class="wrap topbar-inner">
       <a class="brand" href="../index.html">
         <img src="../assets/ng_logo.png" alt="" width="256" height="256">
         <span>Nicholas A Gayle</span>
@@ -41,13 +41,14 @@
         <a href="gm-deck.html">GM Deck</a>
         <a href="onboarding-training-dashboard.html" aria-current="page">Onboarding Dashboard</a>
         <a href="../index.html#contact">Contact</a>
+        <a class="nav-cta" href="../assets/Nicholas_Gayle_Resume.pdf">Download Résumé</a>
       </nav>
     </div>
   </header>
   <noscript>
     <style>
-      @media (max-width: 1080px) {
-        .nav-links { display: flex !important; position: static; box-shadow: none; border: 0; }
+      @media (max-width: 1180px) {
+        .nav-links { display: flex !important; position: static; box-shadow: none; border: 0; flex-direction: row; flex-wrap: wrap; }
         .nav-toggle { display: none !important; }
       }
     </style>
@@ -108,32 +109,32 @@
         </section>
 
         <section class="step" id="ask">
-          <p class="step-kicker">Step 01</p>
+          <p class="step-kicker">01</p>
           <h2>Ask</h2>
           <p>The question for this file is whether one Excel view can show a leader where attrition and training sit, by shift and by line, without using anyone’s real record. It is a recreated sample. The names are fake. There is no real employee data in it.</p>
         </section>
 
         <section class="step" id="prepare">
-          <p class="step-kicker">Step 02</p>
+          <p class="step-kicker">02</p>
           <h2>Prepare</h2>
           <p>The workbook holds 1,000 simulated records with fake names. It is not an export from Honda, and it is not an employee file. I built it so the shape of an onboarding dashboard can be reviewed without putting a real person on the sheet.</p>
         </section>
 
         <section class="step" id="process">
-          <p class="step-kicker">Step 03</p>
+          <p class="step-kicker">03</p>
           <h2>Process</h2>
           <p>The rows are arranged so first shift and second shift can be compared, and so separations can be counted by line. Fake names stay in the file as fake names. The label on this page — recreated sample, simulated data, no real employee data — is part of the cleaning, not a footnote.</p>
         </section>
 
         <section class="step" id="analyze">
-          <p class="step-kicker">Step 04</p>
+          <p class="step-kicker">04</p>
           <h2>Analyze</h2>
           <p>In the sample, overall attrition is 17%. First shift is 21%. Second shift is 13%. First shift accounts for 104 separations, led by line DL (18), WT2 (14), and INT (14).</p>
           <p>Area training is close across shifts: 77% on first shift and 78% on second shift for line WT1, area WT03. In this file, the gap is attrition by shift, not those training rates.</p>
         </section>
 
         <section class="step" id="share">
-          <p class="step-kicker">Step 05</p>
+          <p class="step-kicker">05</p>
           <h2>Share</h2>
           <p>The dashboard is one sheet a reviewer can scan: shift attrition, where separations cluster, and area training side by side. The picture below is that recreated view, cropped from the sample card so the gauges can be read. Click it to enlarge. The workbook itself is the download.</p>
           <figure class="figure">
@@ -149,7 +150,7 @@
         </section>
 
         <section class="step" id="act">
-          <p class="step-kicker">Step 06</p>
+          <p class="step-kicker">06</p>
           <h2>Act</h2>
           <p>On this simulated sample, the first place to look is first shift. That is where attrition is 21% against 13% on second shift, and where lines DL, WT2, and INT lead the 104 separations. I would not treat training for line WT1, area WT03 as the gap in this file. Those rates are 77% and 78%.</p>
         </section>
