@@ -525,7 +525,8 @@ code {
   margin: 0 0 0.45rem;
   border-radius: 50%;
   object-fit: cover;
-  object-position: center 22%;
+  object-position: center top;
+  image-rendering: auto;
   border: 2px solid rgba(255, 255, 255, 0.4);
   background: transparent;
 }
