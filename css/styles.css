@@ -520,8 +520,8 @@ code {
 }
 
 .snapshot-photo {
-  width: 112px;
-  height: 112px;
+  width: 148px;
+  height: 148px;
   margin: 0 0 0.45rem;
   border-radius: 50%;
   object-fit: cover;
