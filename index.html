@@ -58,6 +58,7 @@
       </button>
       <nav id="site-nav" class="nav-links" aria-label="Primary">
         <a href="index.html" aria-current="page">Home</a>
+        <a href="#skills">Skills</a>
         <a href="projects/red-sox-2027-capstone.html">Red Sox 2027 Capstone</a>
         <a href="projects/gm-deck.html">GM Deck</a>
         <a href="projects/onboarding-training-dashboard.html">Onboarding Dashboard</a>
@@ -144,6 +145,158 @@
       </div>
     </section>
 
+    <section class="block" id="formula-bar" aria-labelledby="fx-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="sec-num">fx</p>
+          <div>
+            <p class="pill">Work proof</p>
+            <h2 id="fx-heading">Excel formula bar</h2>
+          </div>
+        </div>
+        <div class="fx-widget" data-fx-widget>
+          <div class="fx-tabs" role="tablist" aria-label="Dashboard formulas">
+            <button type="button" class="fx-tab is-active" role="tab" id="fx-tab-0" aria-selected="true" aria-controls="fx-formula" data-fx="0">Quarterly Rollup</button>
+            <button type="button" class="fx-tab" role="tab" id="fx-tab-1" aria-selected="false" aria-controls="fx-formula" data-fx="1">Days to Exit</button>
+            <button type="button" class="fx-tab" role="tab" id="fx-tab-2" aria-selected="false" aria-controls="fx-formula" data-fx="2">Live Selector</button>
+            <button type="button" class="fx-tab" role="tab" id="fx-tab-3" aria-selected="false" aria-controls="fx-formula" data-fx="3">Attrition Rate</button>
+          </div>
+          <div class="fx-bar">
+            <span class="fx-badge" aria-hidden="true">fx</span>
+            <span class="fx-cell" id="fx-cell">B3</span>
+            <p class="fx-formula" id="fx-formula" aria-live="polite"><span id="fx-text">=COUNTIFS('1ST SHIFT DATA'!C:C, B3, '1ST SHIFT DATA'!J:J, "&gt;=1/1/2025", '1ST SHIFT DATA'!J:J, "&lt;=3/31/2025")</span><span class="fx-cursor" aria-hidden="true"></span></p>
+          </div>
+          <p class="fx-explain" id="fx-explain">Counts Shift 1 hires by department inside each quarterly window so trend charts update automatically.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="excel-logic" aria-labelledby="logic-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="sec-num">+</p>
+          <div>
+            <p class="pill">Show the work</p>
+            <h2 id="logic-heading">Excel logic behind the dashboards</h2>
+          </div>
+        </div>
+        <div class="logic-list">
+          <details class="logic-card">
+            <summary>Quarterly Rollup</summary>
+            <pre class="logic-code"><code>=COUNTIFS('1ST SHIFT DATA'!C:C, B3, '1ST SHIFT DATA'!J:J, "&gt;=1/1/2025", '1ST SHIFT DATA'!J:J, "&lt;=3/31/2025")</code></pre>
+            <p>This counts first-shift hires in one department whose hire date falls inside a quarter. The trend charts read that count, so they update when the source rows change instead of from a typed total.</p>
+          </details>
+          <details class="logic-card">
+            <summary>Days to Exit</summary>
+            <pre class="logic-code"><code>=IFERROR(DATEDIF(J2, K2, "D"), "")</code></pre>
+            <p>This returns the number of days from hire date to exit date for a separated associate. If the exit date is blank, the cell stays blank instead of showing an error for someone still active.</p>
+          </details>
+          <details class="logic-card">
+            <summary>Live Selector</summary>
+            <pre class="logic-code"><code>=VLOOKUP($AF$30, 'PROCESS RANKINGS'!J54:K97, 2, FALSE)</code></pre>
+            <p>The dashboard dropdown writes the chosen process into one cell. This lookup returns that process’s rank from the rankings table, so the KPI view switches with the selection.</p>
+          </details>
+          <details class="logic-card">
+            <summary>Attrition Rate</summary>
+            <pre class="logic-code"><code>='QTR DATA'!M12/'QTR DATA'!C12</code></pre>
+            <p>This divides quarterly exits by quarterly headcount for the shift. The attrition gauge follows those two rollups instead of a percentage typed by hand.</p>
+          </details>
+          <details class="logic-card">
+            <summary>Red Sox cap and filter logic</summary>
+            <pre class="logic-code"><code>44 raw free-agent rows → 18 right-handed bat targets
+$230.9M + AAV &lt;= $245.3M</code></pre>
+            <p>The free-agent list starts at 44 raw rows and is filtered to 18 valid right-handed bat targets. A signing stays in range only when the $230.9M baseline plus that player’s AAV is at or under the proposed $245.3M cap.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="pursuit-board" aria-labelledby="pursuit-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="sec-num">#</p>
+          <div>
+            <p class="pill">Sign one</p>
+            <h2 id="pursuit-heading">Red Sox 2027 Free-Agent Pursuit Board</h2>
+          </div>
+        </div>
+        <p class="pursuit-note">$230.9M baseline after 10 non-tenders. $14.4M room under the $245.3M proposed cap. $171.2M floor. Sign one.</p>
+        <div class="table-scroll" tabindex="0">
+          <table class="rec-table pursuit-table">
+            <caption>Ranked pursuit order under the proposed 2027 cap.</caption>
+            <thead>
+              <tr>
+                <th scope="col">Order</th>
+                <th scope="col">Player</th>
+                <th scope="col">Role</th>
+                <th scope="col">Terms</th>
+                <th scope="col">Payroll after</th>
+                <th scope="col">Under cap</th>
+                <th scope="col">Why this rank</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">#1</th>
+                <td>Mauricio Dubón</td>
+                <td>Utility 2B/SS/3B</td>
+                <td>$9.0M / 2 yr</td>
+                <td>$239.9M</td>
+                <td>$5.4M</td>
+                <td>Best Fenway pull-contact fit (.333 in-zone pull BA), +$0.54M est. surplus</td>
+              </tr>
+              <tr>
+                <th scope="row">#2</th>
+                <td>Alec Bohm</td>
+                <td>1B/DH RH bat</td>
+                <td>$10.0M / 1 yr</td>
+                <td>$240.9M</td>
+                <td>$4.4M</td>
+                <td>First fallback if Dubón re-signs with Atlanta</td>
+              </tr>
+              <tr>
+                <th scope="row">#3</th>
+                <td>Taylor Ward</td>
+                <td>RH bat / hedge</td>
+                <td>$12.0M / 1 yr</td>
+                <td>$242.9M</td>
+                <td>$2.4M</td>
+                <td>Buy-low fallback after auditing his official 2026 line</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="scroll-hint">On a small screen, swipe the table sideways.</p>
+        <p><a href="projects/red-sox-2027-capstone.html">Read the full Red Sox 2027 Capstone</a></p>
+      </div>
+    </section>
+
+    <section class="block" id="honda-impact" aria-labelledby="honda-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="sec-num">→</p>
+          <div>
+            <p class="pill">Honda · Greensburg, IN</p>
+            <h2 id="honda-heading">Problem, solution, impact</h2>
+          </div>
+        </div>
+        <div class="impact-grid">
+          <article class="impact-card">
+            <h3>Problem</h3>
+            <p>Manual monthly training tracking took 10+ hours/month and hid where new-hire attrition was spiking across shifts.</p>
+          </article>
+          <article class="impact-card">
+            <h3>What I Built</h3>
+            <p>Standardized Excel tracking workbooks and KPI dashboards paired with structured floor onboarding workflows.</p>
+          </article>
+          <article class="impact-card">
+            <h3>Result</h3>
+            <p>Cut manual reporting time by <strong>10 hrs/month</strong> and helped reduce new-hire attrition by <strong>71%</strong>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="block" aria-labelledby="comp-heading">
       <div class="wrap">
         <div class="section-head">
@@ -184,30 +337,32 @@
         </div>
         <div class="skill-grid">
           <article class="panel">
-            <h3>Core Tools &amp; Reporting</h3>
+            <h3>Analytics &amp; Spreadsheets</h3>
             <ul>
-              <li>Excel, including PivotTables, XLOOKUP, and VLOOKUP</li>
-              <li>PowerPoint</li>
-              <li>Dashboards</li>
-              <li>Operations &amp; onboarding reporting</li>
+              <li>Microsoft Excel (COUNTIFS/SUMIFS, VLOOKUP/XLOOKUP, Pivot Tables, Dashboards, KPI Tracking)</li>
+              <li>Data Cleaning &amp; Validation</li>
+              <li>Executive Reporting</li>
+              <li>PowerPoint / Google Slides</li>
             </ul>
           </article>
           <article class="panel">
-            <h3>Analytical Practices</h3>
+            <h3>Operations &amp; Business Analysis</h3>
             <ul>
-              <li>Ask-to-Act framing</li>
-              <li>Data cleaning &amp; deduplication</li>
-              <li>KPI &amp; attrition tracking</li>
-              <li>Executive storytelling</li>
+              <li>Process Optimization</li>
+              <li>Root-Cause Analysis</li>
+              <li>SOP &amp; Training Design</li>
+              <li>Cross-Shift Workforce Analytics</li>
+              <li>Stakeholder Briefings</li>
             </ul>
           </article>
           <article class="panel">
-            <h3>Currently Learning &amp; Familiar</h3>
+            <h3>Expanding Technical Toolkit</h3>
+            <p class="skill-kicker">Currently learning, except where noted</p>
             <ul>
-              <li>SQL — currently learning</li>
-              <li>Tableau — currently learning</li>
-              <li>Python — currently learning</li>
-              <li>Microsoft Access — familiar</li>
+              <li>SQL (BigQuery) <span class="skill-note">Currently learning</span></li>
+              <li>Python <span class="skill-note">Currently learning</span></li>
+              <li>Tableau <span class="skill-note">Currently learning</span></li>
+              <li>Microsoft Access <span class="skill-note">Familiar</span></li>
             </ul>
           </article>
         </div>
