@@ -1248,6 +1248,13 @@ code {
   color: var(--hero-muted);
 }
 
+.page-hero .zoom img {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.22);
+}
+
 .compare article {
   background: var(--chip);
   border: 1px solid var(--line);
