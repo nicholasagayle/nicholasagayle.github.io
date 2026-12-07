@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Indiana Medicaid Eligibility Operations Capstone · Nicholas A. Gayle</title>
+  <meta name="description" content="A Google Data Analytics capstone on Indiana Medicaid and CHIP enrollment, applications, processing times, and call-center waits from 2017 to 2026, compared with five Midwest states.">
+  <link rel="canonical" href="https://nicholasagayle.github.io/projects/indiana-medicaid-capstone.html">
+  <meta property="og:title" content="Indiana Medicaid Eligibility Operations Capstone · Nicholas A. Gayle">
+  <meta property="og:description" content="Indiana Medicaid and CHIP enrollment is down 33.8% from its April 2023 peak, and call-center waits rose from 1 to 26 minutes.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://nicholasagayle.github.io/projects/indiana-medicaid-capstone.html">
+  <meta property="og:image" content="https://nicholasagayle.github.io/assets/medicaid_card_1200x675.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0C2340">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="accent-bar" aria-hidden="true"></div>
+    <div class="wrap topbar-inner">
+      <a class="brand" href="../index.html">
+        <img src="../assets/ng_logo.png" alt="" width="256" height="256">
+        <span>Nicholas A Gayle</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" class="nav-links" aria-label="Primary">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="indiana-medicaid-capstone.html" aria-current="page">Medicaid Capstone</a>
+        <a href="red-sox-2027-capstone.html">Red Sox 2027 Capstone</a>
+        <a href="gm-deck.html">GM Deck</a>
+        <a href="onboarding-training-dashboard.html">Onboarding Dashboard</a>
+        <a href="../index.html#contact">Contact</a>
+        <a class="nav-cta" href="../assets/Nicholas_Gayle_Resume.pdf">Download Résumé</a>
+      </nav>
+    </div>
+  </header>
+  <noscript>
+    <style>
+      @media (max-width: 1180px) {
+        .nav-links { display: flex !important; position: static; box-shadow: none; border: 0; flex-direction: row; flex-wrap: wrap; }
+        .nav-toggle { display: none !important; }
+      }
+    </style>
+  </noscript>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap page-hero-grid">
+        <div>
+          <p class="crumbs"><a href="../index.html">Home</a> / Indiana Medicaid Capstone</p>
+          <p class="eyebrow"><span class="mark" aria-hidden="true"></span>Google Data Analytics Capstone</p>
+          <h1>Indiana Medicaid &amp; CHIP Eligibility Operations, 2017–2026</h1>
+          <p class="lede">Enrollment, applications, processing times, and call-center waits, compared with five Midwest states.</p>
+          <div class="actions">
+            <a class="btn btn-light" href="../assets/downloads/Indiana_Medicaid_Eligibility_Ops_Capstone.pptx" download>Download the deck (.pptx)</a>
+            <a class="btn btn-ghost" href="../assets/downloads/Indiana_Medicaid_Eligibility_Ops_Capstone.xlsx" download>Download the workbook (.xlsx)</a>
+            <a class="btn btn-ghost" href="#sources">Public data sources</a>
+          </div>
+        </div>
+        <figure class="figure">
+          <button type="button" class="zoom">
+            <img src="../assets/medicaid/medicaid-headline-numbers.jpg" width="2000" height="1125" alt="Deck slide with four headline numbers for Indiana, July 2026: enrollment down 33.8 percent from its peak, a 26.0 minute average call wait, 25.8 percent call abandonment, and 6.5 percent of items processed in more than 45 days.">
+            <span class="zoom-label" aria-hidden="true">Enlarge</span>
+          </button>
+          <figcaption>The headline numbers, Indiana, July 2026 (latest Updated/Final month).</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="wrap case-layout">
+      <nav class="toc" aria-label="On this page">
+        <p class="eyebrow">On this page</p>
+        <ol>
+          <li><a href="#glance">At a glance</a></li>
+          <li><a href="#ask">Ask</a></li>
+          <li><a href="#prepare">Prepare</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#analyze">Analyze</a></li>
+          <li><a href="#share">Share</a></li>
+          <li><a href="#act">Act</a></li>
+          <li><a href="#result">Result</a></li>
+          <li><a href="#limits">Honest limits</a></li>
+          <li><a href="#next">What I'd do next</a></li>
+          <li><a href="#sources">Sources</a></li>
+        </ol>
+      </nav>
+
+      <div class="case-main prose">
+        <section id="glance">
+          <p class="eyebrow">At a glance</p>
+          <h2>Fewer people enrolled, and much longer waits.</h2>
+          <div class="stat-grid">
+            <p class="stat"><b>−33.8%</b><span>Enrollment vs. the April 2023 peak</span></p>
+            <p class="stat"><b>26.0 min</b><span>Average call wait, July 2026 (1.0 in June 2024)</span></p>
+            <p class="stat"><b>25.8%</b><span>Call abandonment, July 2026 (2.2% in June 2024)</span></p>
+            <p class="stat"><b>6.5%</b><span>Items processed in more than 45 days, July 2026</span></p>
+          </div>
+          <p>Indiana Medicaid and CHIP enrollment fell from 2,059,657 in April 2023 to 1,363,810 in July 2026, the steepest drop of the six Midwest states in this comparison. July 2026 is the latest Updated/Final month. August 2026 is preliminary only, and I label it that way every time it appears.</p>
+          <p>This is a portfolio capstone built from public CMS data. It is not an official FSSA document.</p>
+        </section>
+
+        <section class="step" id="ask">
+          <p class="step-kicker">01</p>
+          <h2>Ask</h2>
+          <p>How have Indiana’s Medicaid and CHIP applications, eligibility determinations, enrollment, processing times, and call-center performance changed since the end of continuous coverage, and how does Indiana compare with Midwest peers?</p>
+          <p>Three date markers frame every chart: March 2020, when the COVID-19 public health emergency began and continuous coverage started; April 2023, when continuous coverage ended and unwinding began; and June 2024, the CMS target month for completing unwinding renewals. They are markers only. Every number on this page is computed from the CMS file.</p>
+          <p>I wrote the analysis for four audiences:</p>
+          <ul>
+            <li>FSSA eligibility operations and DFR leadership</li>
+            <li>The eligibility system IT and business systems team</li>
+            <li>Call-center management</li>
+            <li>Medicaid policy (OMPP)</li>
+          </ul>
+        </section>
+
+        <section class="step" id="prepare">
+          <p class="step-kicker">02</p>
+          <h2>Prepare</h2>
+          <p>One public source: the CMS Medicaid &amp; CHIP Eligibility and Enrollment Performance Indicators, November 2026 release, downloaded on December 7, 2026. I compared Indiana with Illinois, Ohio, Michigan, Kentucky, and Wisconsin, the Midwest neighbors with large Medicaid programs. The result is 112 months per state, 672 clean state-months in all.</p>
+          <p>The states do not report everything the same way. This is what I logged before comparing anything:</p>
+          <div class="table-scroll" tabindex="0">
+            <table class="rec-table">
+              <caption>Where the six states differ in how they report</caption>
+              <thead>
+                <tr>
+                  <th scope="col">State</th>
+                  <th scope="col">Months</th>
+                  <th scope="col">Processing-time reporting</th>
+                  <th scope="col">Call-center definition</th>
+                  <th scope="col">Enrollment and application notes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Indiana</th><td>112</td><td>Application level (CMS footnote); Sep 2024 break</td><td>Includes other programs; live-agent calls only; some after-hours calls excluded</td><td>Preliminary vs. final enrollment revised in 42 months</td></tr>
+                <tr><th scope="row">Illinois</th><td>112</td><td>No CMS footnote</td><td>Generally excludes other programs</td><td>None logged</td></tr>
+                <tr><th scope="row">Ohio</th><td>112</td><td>No CMS footnote</td><td>Offers callbacks</td><td>Any-time-in-month enrollment count (Jul 2021 on); 45 application months include renewals</td></tr>
+                <tr><th scope="row">Michigan</th><td>112</td><td>No CMS footnote</td><td>Includes other programs; not limited to live-agent calls</td><td>Partial full-benefit count in 5 months</td></tr>
+                <tr><th scope="row">Kentucky</th><td>112</td><td>No CMS footnote</td><td>Offers callbacks; includes SBM data</td><td>None logged</td></tr>
+                <tr><th scope="row">Wisconsin</th><td>112</td><td>Application level (CMS footnote)</td><td>None logged</td><td>Some limited-benefit applications omitted (104 months)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="scroll-hint">On a small screen, swipe the table sideways.</p>
+          <p>Coverage is the same in all six states: enrollment and applications from June 2017 (there are no rows from October 2013 to May 2017), adult enrollment from July 2024, processing time for February to April of 2018–2021 and then monthly from January 2022, and call-center data from March 2023.</p>
+        </section>
+
+        <section class="step" id="process">
+          <p class="step-kicker">03</p>
+          <h2>Process</h2>
+          <p>The goal was one trusted row per state-month, with every judgment call written down.</p>
+          <ol class="flow">
+            <li><b>222</b><span>Raw Indiana rows</span></li>
+            <li><b>112</b><span>Unique months</span></li>
+            <li><b>×6</b><span>Indiana plus five peers</span></li>
+            <li><b>672</b><span>Clean state-months</span></li>
+          </ol>
+          <ul>
+            <li><strong>One row per state-month.</strong> Where a month has both a Preliminary and an Updated/Final row, I kept the Updated/Final one. August 2026 has only a preliminary row, so it is flagged.</li>
+            <li><strong>Typed columns and computed metrics.</strong> The period was split into date, year, and month, and the counts were made numeric. I added year-over-year change, percent change from each state’s own peak, and determinations divided by applications.</li>
+            <li><strong>Gaps logged, not filled in.</strong> Adult enrollment starts in July 2024, call-center data starts in March 2023, and there are no monthly rows from October 2013 to May 2017.</li>
+            <li><strong>Processing-time caveats.</strong> Percentages use the sum of the five processing-time buckets as the denominator. Indiana and Wisconsin report at the application level, and Indiana’s buckets never match its determinations (0 of 68 months).</li>
+            <li><strong>A possible reporting break in September 2024.</strong> The bucket-sum to determinations ratio jumped from 0.917 in August 2024 to 1.384 in September 2024.</li>
+          </ul>
+          <div class="callout">
+            <p><strong>Determinations ÷ applications is not an approval rate.</strong> The CMS field counts only individuals determined eligible at application. Denials and incomplete applications are not in it.</p>
+          </div>
+          <p>The cleaning rules and a data-quality log (DQ-01 to DQ-10) are in the workbook’s README and Data_Quality_Log sheets. The clean table came from a scripted, repeatable build. I am currently learning Python and SQL, and I am not presenting that script as my own coding work.</p>
+        </section>
+
+        <section class="step" id="analyze">
+          <p class="step-kicker">04</p>
+          <h2>Analyze</h2>
+          <p><strong>Enrollment is down about a third from its peak, the steepest drop of the six states.</strong> Measured from each state’s own peak to July 2026: Indiana −33.8%, Michigan −31.5%, Ohio −25.2%, Illinois −23.7%, Wisconsin −23.5%, and Kentucky −23.0%. I lead with percent change because Ohio counts anyone enrolled at any time in the month, which makes raw levels a weaker comparison.</p>
+          <p><strong>The decline did not stop when unwinding ended.</strong> From June 2024 (1,814,179) to July 2026 (1,363,810), enrollment fell another 450,369, or 24.8%. July 2026 is also 1.7% below the February 2020 level of 1,387,931. Child enrollment (Medicaid plus CHIP) peaked at 895,012 in April 2023 and was 648,141 in July 2026, which is 27.6% lower and 8.2% below February 2020.</p>
+          <figure class="figure">
+            <button type="button" class="zoom">
+              <img src="../assets/medicaid/medicaid-enrollment-trend.jpg" width="2000" height="1125" loading="lazy" alt="Line chart of Indiana total Medicaid and CHIP enrollment from 2017 to 2026. It rises to a peak of 2,059,657 in April 2023 and falls to 1,363,810 in July 2026. Child enrollment is shown below it.">
+              <span class="zoom-label" aria-hidden="true">Enlarge</span>
+            </button>
+            <figcaption>Indiana total and child enrollment, with the public health emergency, unwinding, and unwinding-target markers. August 2026 is the open circle because it is preliminary only.</figcaption>
+          </figure>
+          <p><strong>Applications surged, and eligible determinations lagged.</strong> New applications were 317,868 in 2022, 528,166 in 2023, 787,093 in 2024, and 761,824 in 2025. January to July 2026 already totals 447,252, against 477,159 for the same months of 2024. Determinations divided by applications fell from 0.759 in 2022 to 0.566 in 2024. Because that field counts only people found eligible, it is not an approval rate.</p>
+          <figure class="figure">
+            <button type="button" class="zoom">
+              <img src="../assets/medicaid/medicaid-applications-vs-determinations.jpg" width="2000" height="1125" loading="lazy" alt="Chart of monthly Indiana new applications and eligible determinations. Applications rise after unwinding while eligible determinations lag.">
+              <span class="zoom-label" aria-hidden="true">Enlarge</span>
+            </button>
+            <figcaption>Monthly applications and eligible determinations. The gap widened after unwinding.</figcaption>
+          </figure>
+          <p><strong>Very few cases clear in under 24 hours, and the share over 45 days rose.</strong> In July 2026, 0.4% of bucketed items were processed in under 24 hours (277 of 66,657) and 6.5% took more than 45 days (4,360). The September 2024 break means I compare these percentages within the before and after windows, not across them.</p>
+          <p><strong>Preliminary numbers get revised.</strong> From January 2023 to July 2026, Indiana’s total enrollment changed between the Preliminary and Updated rows in 42 months. The largest revision was December 2023, up 27,361 (+1.49%). Even July 2026 moved up by 6,700.</p>
+        </section>
+
+        <section class="step" id="share">
+          <p class="step-kicker">05</p>
+          <h2>Share</h2>
+          <p>The work is a 10-slide deck and an Excel workbook, both downloadable from this page. The workbook holds the clean table, year and state summaries built with SUMIFS, AVERAGEIFS, and MAXIFS, a data-quality log, and five native Excel charts. I also prepared two tidy extracts for Tableau. I am currently learning Tableau, so a live dashboard is a next step, not part of this capstone.</p>
+          <figure class="figure">
+            <button type="button" class="zoom">
+              <img src="../assets/medicaid/medicaid-call-center-wait.jpg" width="2000" height="1125" loading="lazy" alt="Chart of Indiana average call-center wait and abandonment rate by month from January 2024. The wait rises from about 1 minute in June 2024 to 26 minutes in July 2026.">
+              <span class="zoom-label" aria-hidden="true">Enlarge</span>
+            </button>
+            <figcaption>Call-center waits went from 1 minute to 26 in two years. The 2024 mean wait was 5.25 minutes; January to July 2026 was 16.00 minutes. August 2026 is preliminary: 28.0 minutes and 27.8% abandonment. Indiana counts live-agent transfers only and includes other programs.</figcaption>
+          </figure>
+
+          <figure class="figure">
+            <button type="button" class="zoom">
+              <img src="../assets/medicaid/medicaid-indiana-vs-midwest-peers.jpg" width="2000" height="1125" loading="lazy" alt="Two bar charts comparing six Midwest states. The left shows percent change in enrollment from each state’s own peak to July 2026, with Indiana lowest at minus 33.8 percent. The right shows July 2026 average call wait, with Illinois at 29 minutes and Indiana at 26.">
+              <span class="zoom-label" aria-hidden="true">Enlarge</span>
+            </button>
+            <figcaption>Indiana has the steepest enrollment drop and the second-longest call wait. July 2026 waits in minutes: Illinois 29, Indiana 26, Wisconsin 13, Ohio 3, Michigan 2, Kentucky 0. Definitions differ by state, so the wait ranking is directional.</figcaption>
+          </figure>
+          <div class="actions">
+            <a class="btn btn-navy" href="../assets/downloads/Indiana_Medicaid_Eligibility_Ops_Capstone.pptx" download>Download the deck (.pptx)</a>
+            <a class="btn btn-navy" href="../assets/downloads/Indiana_Medicaid_Eligibility_Ops_Capstone.xlsx" download>Download the workbook (.xlsx)</a>
+          </div>
+        </section>
+
+        <section class="step" id="act">
+          <p class="step-kicker">06</p>
+          <h2>Act</h2>
+          <p>These are an analyst’s suggestions for the eligibility operations team. They are my own, not FSSA policy.</p>
+          <ol>
+            <li><strong>Treat call-center waits as a production-health metric.</strong> Wait rose from 1.0 to 26.0 minutes and abandonment from 2.2% to 25.8% between June 2024 and July 2026. Compare the spikes with defects, batch failures, and overflow design.</li>
+            <li><strong>Track cases over 45 days and fix processing-time reporting.</strong> 6.5% of July 2026 items took more than 45 days. Indiana reports at the application level, and the bucket ratio broke in September 2024 (0.917 to 1.384).</li>
+            <li><strong>Report on final data and trace the enrollment decline.</strong> Enrollment was revised in 42 months between preliminary and final. Check whether procedural closures or notices drive the 24.8% drop since June 2024.</li>
+          </ol>
+          <figure class="figure">
+            <button type="button" class="zoom">
+              <img src="../assets/medicaid/medicaid-recommendations.jpg" width="2000" height="1125" loading="lazy" alt="Deck slide listing three recommendations and next steps: treat call-center waits as a production-health metric, track cases over 45 days and fix processing-time reporting, and report on final data and trace the enrollment decline.">
+              <span class="zoom-label" aria-hidden="true">Enlarge</span>
+            </button>
+            <figcaption>The three recommendations and next steps from the deck.</figcaption>
+          </figure>
+        </section>
+
+        <section class="step" id="result">
+          <p class="step-kicker">Result</p>
+          <h2>Result</h2>
+          <p>A sourced, six-state picture of Indiana Medicaid and CHIP operations: enrollment down 33.8% from its April 2023 peak, call-center waits up from 1.0 to 26.0 minutes, 6.5% of July 2026 items taking more than 45 days, and a documented list of the places where the data cannot be compared at face value.</p>
+        </section>
+
+        <section class="step" id="limits">
+          <div class="limits">
+            <p class="step-kicker">Limits</p>
+            <h2>Honest limits</h2>
+            <ul>
+              <li>August 2026 is preliminary only. July 2026 is the latest Updated/Final month, and August should be expected to move.</li>
+              <li>Determinations in the CMS file are individuals found eligible at application. They are not approvals plus denials, so the ratio is not an approval rate.</li>
+              <li>Processing-time percentages use the bucket sum as the denominator, Indiana and Wisconsin report at the application level, and September 2024 looks like a reporting break.</li>
+              <li>Call-center definitions are not identical across states (callbacks, after-hours calls, other programs, live-agent only). Indiana’s own series is the cleaner story, and the peer ranking is directional.</li>
+              <li>Ohio’s enrollment counts anyone enrolled at any time in the month, so peer enrollment levels are imperfectly comparable. I compare percent change.</li>
+              <li>The CMS file has no closure reasons. Whether procedural closures drive the decline is a question to investigate, not a finding.</li>
+              <li>Excel is the tool I used for the workbook and charts. SQL, Python, and Tableau are tools I am currently learning, and this capstone does not claim them.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="step" id="next">
+          <div class="next">
+            <p class="step-kicker">Next</p>
+            <h2>What I'd do next</h2>
+            <ol>
+              <li>Build a monthly operations scorecard in Excel, with a preliminary/final flag, and move it to SQL as I learn it.</li>
+              <li>Add county SNAP and TANF caseloads and Census poverty data. I have already downloaded them, but they are not part of this capstone’s findings.</li>
+              <li>Build a Tableau dashboard from the tidy extract once I am comfortable in the tool.</li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="step" id="sources">
+          <p class="step-kicker">Sources</p>
+          <h2>Public data sources</h2>
+          <p>Every finding on this page comes from the first source below.</p>
+          <ul>
+            <li><a href="https://data.medicaid.gov/dataset/6165f45b-ca93-5bb5-9d06-db29c692a360" target="_blank" rel="noopener noreferrer">CMS Medicaid &amp; CHIP Eligibility and Enrollment Performance Indicators</a>, November 2026 release (<a href="https://download.medicaid.gov/data/pi-dataset-november-2026-release.csv" target="_blank" rel="noopener noreferrer">CSV download</a>), data.medicaid.gov. Downloaded December 7, 2026.</li>
+          </ul>
+          <p>Downloaded for the follow-up work above and not used in the findings:</p>
+          <ul>
+            <li><a href="https://www.stats.indiana.edu/fssa_m/default.html" target="_blank" rel="noopener noreferrer">STATS Indiana: FSSA monthly reports</a> (statewide and county SNAP and TANF).</li>
+            <li><a href="https://www.fns.usda.gov/pd/supplemental-nutrition-assistance-program-snap" target="_blank" rel="noopener noreferrer">USDA Food and Nutrition Service: SNAP data tables</a>.</li>
+            <li><a href="https://www2.census.gov/programs-surveys/saipe/datasets/2024/2024-state-and-county/est24all.xls" target="_blank" rel="noopener noreferrer">U.S. Census Bureau: SAIPE 2024 state and county poverty estimates</a>.</li>
+            <li><a href="https://www.in.gov/fssa/dfr/forms-documents-and-tools/statistics/" target="_blank" rel="noopener noreferrer">FSSA Division of Family Resources: statistics and Monthly Management Reports</a>.</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <nav class="more" aria-label="More work">
+        <a href="red-sox-2027-capstone.html">Red Sox 2027 Capstone</a>
+        <a href="gm-deck.html">GM Deck: 20 Slides</a>
+        <a href="onboarding-training-dashboard.html">Onboarding &amp; Training Dashboard</a>
+        <a href="../index.html#projects">All projects</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-name">Nicholas A. Gayle</p>
+        <p>Data analyst and business analyst · Shelbyville, Indiana</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="mailto:nicholasagayle@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/nagayle" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/nicholasagayle" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="../assets/Nicholas_Gayle_Resume.pdf">Résumé</a></li>
+      </ul>
+    </div>
+    <div class="wrap">
+      <p class="legal">© 2026 Nicholas A. Gayle</p>
+    </div>
+  </footer>
+
+  <dialog id="lightbox" aria-label="Enlarged image">
+    <div class="lightbox-inner">
+      <button type="button" class="lightbox-close">Close</button>
+      <img alt="">
+      <p class="lightbox-caption"></p>
+    </div>
+  </dialog>
+  <script src="../js/main.js"></script>
+</body>
+</html>
